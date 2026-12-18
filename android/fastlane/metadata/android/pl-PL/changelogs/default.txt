@@ -1,1 +1,1 @@
-Aplikacja znów uruchamia się poprawnie. Wcześniej część urządzeń zatrzymywała się na ekranie ładowania.
+Stuknięcie ikony na mapie otwiera właściwy defibrylator. Wcześniej po odświeżeniu danych mógł otworzyć się inny.

@@ -176,7 +176,7 @@ class PointsCubit extends Cubit<PointsState> {
           final svgAsset = 'assets/${defibrillator.getIconFilename()}';
           return Marker(
             point: defibrillator.location,
-            key: Key(defibrillators.indexOf(defibrillator).toString()),
+            key: ValueKey(defibrillator),
             child: isPending
                 ? DottedBorder(
                     options: RoundedRectDottedBorderOptions(

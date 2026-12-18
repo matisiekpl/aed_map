@@ -1,1 +1,1 @@
-L'app si avvia di nuovo correttamente. In precedenza, su alcuni dispositivi si fermava alla schermata di caricamento.
+Toccando un'icona sulla mappa si apre il defibrillatore corretto. In precedenza, dopo un aggiornamento dei dati, poteva aprirsene un altro.

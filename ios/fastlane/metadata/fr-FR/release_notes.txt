@@ -1,1 +1,1 @@
-L'application démarre de nouveau correctement. Auparavant, elle restait bloquée sur l'écran de chargement sur certains appareils.
+Toucher une icône sur la carte ouvre le bon défibrillateur. Auparavant, un autre pouvait s'ouvrir après une actualisation des données.

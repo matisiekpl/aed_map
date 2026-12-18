@@ -1,0 +1,1 @@
+Toucher une icône sur la carte ouvre le bon défibrillateur. Auparavant, un autre pouvait s'ouvrir après une actualisation des données.

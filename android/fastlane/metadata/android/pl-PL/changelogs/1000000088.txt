@@ -1,0 +1,1 @@
+Stuknięcie ikony na mapie otwiera właściwy defibrylator. Wcześniej po odświeżeniu danych mógł otworzyć się inny.

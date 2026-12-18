@@ -1,0 +1,1 @@
+Al tocar un icono del mapa se abre el desfibrilador correcto. Antes, tras actualizar los datos, podía abrirse otro.

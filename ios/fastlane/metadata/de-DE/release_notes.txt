@@ -1,1 +1,1 @@
-Die App startet wieder korrekt. Zuvor blieb sie auf einigen Geräten beim Ladebildschirm hängen.
+Ein Tippen auf ein Symbol in der Karte öffnet den richtigen Defibrillator. Zuvor konnte sich nach einer Datenaktualisierung ein anderer öffnen.

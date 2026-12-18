@@ -1,7 +1,6 @@
 import 'package:aed_map/bloc/edit/edit_cubit.dart';
 import 'package:aed_map/bloc/edit/edit_state.dart';
 import 'package:aed_map/bloc/routing/routing_cubit.dart';
-import 'package:flutter/foundation.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
 import 'package:flutter_map/flutter_map.dart';
@@ -16,6 +15,7 @@ import '../../bloc/panel/panel_cubit.dart';
 import '../../bloc/points/points_cubit.dart';
 import '../../bloc/points/points_state.dart';
 import '../../bloc/routing/routing_state.dart';
+import '../../models/aed.dart';
 import '../../shared/utils.dart';
 
 class RasterMap extends StatefulWidget {
@@ -56,10 +56,7 @@ class _RasterMapState extends State<RasterMap> with TickerProviderStateMixin {
           listenWhen: (previous, current) =>
               current is PointsLoadSuccess &&
               previous is PointsLoadSuccess &&
-              ((current.defibrillators.length != previous.defibrillators.length) ||
-                  (current.defibrillators.first.access != previous.defibrillators.first.access) ||
-                  (current.defibrillators.first.id != previous.defibrillators.first.id) ||
-                  !setEquals(current.pendingIds, previous.pendingIds)),
+              current.markers != previous.markers,
           child: BlocListener<PointsCubit, PointsState>(
             listener: (BuildContext context, PointsState state) {
               if (state is PointsLoadSuccess) {
@@ -179,16 +176,9 @@ class _RasterMapState extends State<RasterMap> with TickerProviderStateMixin {
                                     controller: markersController,
                                     minimumClusterSize: 3,
                                     onMarkerTap: (Marker marker) {
-                                      var pointsState =
-                                          context.read<PointsCubit>().state;
-                                      if (pointsState is! PointsLoadSuccess) {
-                                        return;
-                                      }
-                                      var defibrillator = pointsState
-                                          .defibrillators[int.parse(marker.key
-                                              .toString()
-                                              .replaceAll('[<\'', '')
-                                              .replaceAll('\'>]', ''))];
+                                      var defibrillator =
+                                          (marker.key as ValueKey<Defibrillator>)
+                                              .value;
                                       context.read<RoutingCubit>().cancel();
                                       context
                                           .read<PointsCubit>()

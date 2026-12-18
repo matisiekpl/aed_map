@@ -1,0 +1,1 @@
+Tapping an icon on the map opens the correct defibrillator. Previously a different one could open after a data refresh.
