@@ -50,14 +50,14 @@ dependencies:
   equatable: ^2.0.8
   package_info_plus: ^10.0.0
   sentry_flutter: ^9.20.0
-  firebase_analytics: ^12.3.0
-  firebase_core: ^4.7.0
+  firebase_analytics: ^12.6.1
+  firebase_core: ^4.15.2
   mixpanel_flutter: ^2.6.0
   introduction_screen: ^4.0.0
   flutter_phoenix: ^1.1.1
   path_provider: ^2.1.5
   in_app_review: ^2.0.11
-  firebase_remote_config: ^6.4.0
+  firebase_remote_config: ^6.7.1
   flutter_web_auth_2: ^5.0.2
   font_awesome_flutter: ^11.0.0
   osm_opening_hours: ^1.0.2
